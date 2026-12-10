@@ -421,7 +421,7 @@
 - [nvzone/typr](https://github.com/nvzone/typr) - Most Beautiful Typing practice plugin for Neovim with dashboard
 - [iDvel/rime-ice](https://github.com/iDvel/rime-ice) - Rime 配置：雾凇拼音 | 长期维护的简体词库
 - [smjonas/inc-rename.nvim](https://github.com/smjonas/inc-rename.nvim) - Incremental LSP renaming based on Neovim's command-preview feature.
-- [sontungexpt/url-open](https://github.com/sontungexpt/url-open) - Minimal plugin allow you to open url under cursor in neovim without netrw with default browser of your system and highlight url
+- [sontungexpt/url-open](https://github.com/sontungexpt/url-open) - A Neovim plugin that highlights and safely opens URLs, local paths, and package references under the cursor. Package-aware for npm, PyPI, Cargo, RubyGems, Go, Composer, NuGet, Maven/Gradle, Docker, Ni
 - [ouuan/nvim-bigfile](https://github.com/ouuan/nvim-bigfile) - Detect big files and disable features like LSP and TreeSitter to improve performance, with per-filetype size limit support.
 - [typicode/bg.nvim](https://github.com/typicode/bg.nvim) - Automatically sync your terminal background with your Neovim colorscheme 🎆
 - [brenoprata10/nvim-highlight-colors](https://github.com/brenoprata10/nvim-highlight-colors) - Highlight colors for neovim
